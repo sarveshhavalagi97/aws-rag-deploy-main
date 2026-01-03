@@ -1,0 +1,27 @@
+1) # Download the AWS CLI installer directly
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+
+2) # Use Python's built-in zipfile module to extract
+python3 -m zipfile -e awscliv2.zip .
+
+3) # Install AWS CLI
+sudo ./aws/install --bin-dir /usr/local/bin --install-dir /usr/local/aws-cli --update
+
+4) # Verify the installation
+aws --version
+
+5) # Install uvcurl -LsSf https://astral.sh/uv/install.sh | sh
+
+6) # Install crewai
+uv tool install crewai
+
+6) # Configure AWS CLI
+aws configure
+
+7) # Verify AWS CLI configuration
+aws sts get-caller-identity
+
+8) pip3 install crewai_tools
+
+9) pip3 install boto3
+
